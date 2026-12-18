@@ -10,24 +10,6 @@ An end-to-end healthcare data analytics case study using MySQL and Microsoft Exc
 
 The project follows a practical workflow: inspect the `patient_visits` table, clean and validate the data in MySQL, move the prepared data into Excel, build PivotTables and KPIs, add slicers, design an interactive dashboard, and interpret the operational findings.
 
-This repository is based on [“Beyond the Numbers: What 500 Patient Visits Reveal About Healthcare Operations”](https://medium.com/@infolinkmuoki/beyond-the-numbers-what-500-patient-visits-reveal-about-healthcare-operations-cd38e1a5a5d8), written by [Dennis Muoki](https://medium.com/@infolinkmuoki).
-
-## Table of contents
-
-- [Project overview](#project-overview)
-- [Objectives](#objectives)
-- [Dataset](#dataset)
-- [Data cleaning](#data-cleaning)
-- [Analysis](#analysis)
-- [Pivot Tables](#pivot-tables)
-- [Dashboard](#dashboard)
-- [Key insights](#key-insights)
-- [Recommendations](#recommendations)
-- [Tools used](#tools-used)
-- [Repository contents](#repository-contents)
-- [Conclusion](#conclusion)
-- [Source documentation](#source-documentation)
-
 ## [![Project overview](https://img.shields.io/badge/01-Project%20overview-0b7285)](#project-overview)
 
 Healthcare organisations collect operational information through patient visits, diagnoses, prescriptions, and insurance records. This project turns those records into an analytical report for examining service demand, recurring patterns, and operational planning questions.
