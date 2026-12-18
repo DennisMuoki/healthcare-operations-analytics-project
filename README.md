@@ -12,8 +12,6 @@ The project follows a practical workflow: inspect the `patient_visits` table, cl
 
 This repository is based on [“Beyond the Numbers: What 500 Patient Visits Reveal About Healthcare Operations”](https://medium.com/@infolinkmuoki/beyond-the-numbers-what-500-patient-visits-reveal-about-healthcare-operations-cd38e1a5a5d8), written by [Dennis Muoki](https://medium.com/@infolinkmuoki).
 
-> **Accuracy note:** The source article publishes the project documentation, screenshots, SQL process, and selected results. It does not publish the original Excel workbook or the complete patient-level dataset. The included Excel file is a documentation companion containing only information explicitly published in the article.
-
 ## Table of contents
 
 - [Project overview](#project-overview)
